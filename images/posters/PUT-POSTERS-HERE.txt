@@ -1,0 +1,15 @@
+PUT YOUR POSTER PICTURES IN THIS FOLDER
+
+Name them by number, starting at 1, with no gaps:
+  Movies:  movie-1.jpg, movie-2.jpg, movie-3.jpg ...
+  Series:  series-1.jpg, series-2.jpg, series-3.jpg ...
+
+- Use small letters and a dash, exactly as above.
+- .jpg, .jpeg, .png and .webp all work.
+- Portrait (tall) pictures look best, about 400 x 600 pixels, under 200 KB each.
+
+Then open config.js and, under "popular", set:
+  movies: how many movie posters you added
+  series: how many series posters you added
+
+Any number that has no picture shows a coloured placeholder instead.
